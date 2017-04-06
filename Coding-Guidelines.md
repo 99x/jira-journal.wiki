@@ -9,8 +9,8 @@ git config --global pull.rebase true
 
 Most of the development done using [VS Code](https://code.visualstudio.com/). We prefer having a common **development workspace**. For that reason, we recommend installing following:
 
-* Install ESLint
-* Install Beautify
+* Install [Beautify](https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify) 
+* Install [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
 
 # Coding Style
 
