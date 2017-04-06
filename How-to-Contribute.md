@@ -1,0 +1,50 @@
+# Contributing to JIRA Journal
+
+There are many ways to contribute to the [`jira-journal`](https://github.com/99xt/jira-journal) project: logging bugs, submitting pull requests, reporting issues, and creating suggestions.
+
+Issues labeled [`beginner`](https://github.com/99xt/jira-journal/issues?q=is%3Aopen+is%3Aissue+label%3A%22beginner%22) are good candidates to pick up if you are in the code for the first time.
+
+## Build and Run from Source
+To understand how JIRA Journal works or to debug an issue, get the source, build it, and run the tool locally.
+
+### Installing Prerequisites
+1. Install Git
+2. Install a recent version of NodeJS
+3. Checkout the code and install dependencies
+```
+git clone https://github.com/99xt/jira-journal
+cd jira-journal
+npm install
+```
+4. Download ngrok and copy to app root
+
+### Packaging
+JIRA Journal can be packaged to Skype Bot and other [channels that is supported by Bot Framework](https://docs.botframework.com/en-us/csharp/builder/sdkreference/gettingstarted.html#channels).
+
+## Development Workflow
+
+### Validate your changes
+TBD
+
+### Debugging
+TBD
+
+### Linting
+TBD
+
+## Pull Requests
+To quickly review and accept your pull requests, always create one pull request per issue and [link the issue in the pull request](https://github.com/blog/957-introducing-issue-mentions).
+
+Be sure to follow our [Coding Guidelines](https://github.com/99xt/jira-journal/wiki/Coding-Guidelines).
+
+Keep code changes small as possibile.
+
+### Where to contribute
+Check out the [full list of issues](https://github.com/99xt/jira-journal/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue) for all potential areas for contributions.
+
+## Etiquette
+Limit discussion to English.
+
+Keep the conversations clear, transparent, and direct.
+
+Be courteous and professional at all times.
