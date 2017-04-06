@@ -2,7 +2,7 @@
 
 - [[Roadmap]]
 - [[Iteration plans]]
-- [[Development Process]]
+- [[Development process]]
 - [[Issue tracking]]
 - [[Release process]]
 - [[Running the endgame]]
@@ -11,8 +11,8 @@
 **Contributing**
 - [[How to contribute]]
 - [[Submitting bugs and suggestions]]
-- [[Coding Guidelines]]
-- [[Code Review Guidelines]]
+- [[Coding guidelines]]
+- [[Code review guidelines]]
 
 **Documentation**
 - [[Skype Bot]]
