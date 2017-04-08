@@ -1,4 +1,4 @@
-# Contributing to JIRA Journal
+## Contributing to JIRA Journal
 
 There are many ways to contribute to the [`jira-journal`](https://github.com/99xt/jira-journal) project: logging bugs, submitting pull requests, reporting issues, and creating suggestions.
 
