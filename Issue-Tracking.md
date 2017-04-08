@@ -1,10 +1,10 @@
 ## Popular queries
-* Inbox tracking
-* Bugs to be verified
-* Verification needed
+* [Inbox tracking](https://github.com/99xt/jira-journal/issues?utf8=%E2%9C%93&q=is%3Aopen%20no%3Aassignee%20-label%3Afeature-request%20-label%3Aiteration-plan%20-label%3Aplan-item)
+* [Bugs to be verified](https://github.com/99xt/jira-journal/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Abug%20-label%3Averified%20is%3Aclosed%20-label%3Aduplicate%20-label%3Ainvalid%20)
+* [Verification needed](https://github.com/99xt/jira-journal/issues?q=is%3Aissue+-label%3Averified+is%3Aclosed+label%3Averification-needed)
 
 ## Inboxing
-EVery week one of the teammates triage new issues and pull requests submitted by the community.
+Every week one of the teammates triage new issues and pull requests submitted by the community.
 
 ### Inbox Tracking
 The **inbox tracker** should do followings:
@@ -32,7 +32,25 @@ The JIRA Journal team together with the JIRA Journal Community will answer your 
 * JIRA Journal team monitor feature requests.
 * Feature requests are assigned to `On Plate` milestone. Our goal is to keep it under 100 issues.
 
-### Planning
+## Verify
+* We must verify all the issues.
+* Implecity verify all issues labled as `bug`.
+* Explicitly request to verify issues with `verification-needed` label.
+
+Find issues that are to be verified with these queries:
+* [Bugs to be verified](https://github.com/99xt/jira-journal/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Abug%20-label%3Averified%20is%3Aclosed%20-label%3Aduplicate%20-label%3Ainvalid%20)
+* [Verification needed issues](https://github.com/99xt/jira-journal/issues?q=is%3Aissue+-label%3Averified+is%3Aclosed+label%3Averification-needed)
+
+Follow these rules:
+1. Query issues that requires verification.
+2. Start with your own issues but not closed.
+3. Pick an item.
+* Assign `verified` label when you start.
+* Verify the issue.
+* If the issue still shows, replace `verified` label with `verification-found` label.
+* Go back to #3.
+
+## Planning
 We use issues for iteration planning with the label `iteration-plan` and a list of `[ ] tasks` for different items for each erea:
 * Important Dates
 * Plan Items for `performance`, `feedback`, `debt`, `adoption`, `engineering`, `exploration`.
