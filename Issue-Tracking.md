@@ -21,7 +21,7 @@ The JIRA Journal team together with the JIRA Journal Community will answer your 
 **Everyone** should do following to their assigned issues:
 * If the issue need more info, assign `need-more-info` label and ask for more information in a comment.
 * Ensure the issue has a **type** label assigned, i.e. `bug`, `feature-request`, `need-more-info`, `debt`.
-* Ensure the issue has a **feature area** label, and optionally a *sub area* label assigned. See [Feature Areas]().
+* Ensure the issue has a **feature area** label, and optionally a *sub area* label assigned. See [Feature Areas](https://github.com/99xt/jira-journal/wiki/Feature-Areas).
 * Do your utmost to identify duplicates.
 * Is the issue a duplicate? Close it and assign `duplicate` label with the **original issue #** in a comment.
 * If the issue is a feature request, assign `feature-request` label.
