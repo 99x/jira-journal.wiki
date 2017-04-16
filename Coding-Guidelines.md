@@ -5,6 +5,13 @@ We prefer a **rebase workflow**. Most work happens directly on the `master` bran
 git config --global pull.rebase true
 ```
 
+## NPM
+We prefer to manage dependencies via npm. It's a good idea to have everyone on the same version. To make it easier to everone, we recommend setting the following:
+```
+npm config set save=true
+npm config set save-exact=true
+```
+
 ## VS Code
 
 Most of the development done using [VS Code](https://code.visualstudio.com/). We prefer having a common **development workspace**. For that reason, we recommend installing following:
