@@ -8,15 +8,16 @@ Issues labeled [`beginner`](https://github.com/99xt/jira-journal/issues?q=is%3Ao
 To understand how JIRA Journal works or to debug an issue, get the source, build it, and run the tool locally.
 
 ### Installing Prerequisites
-1. Install Git
-2. Install a recent version of NodeJS
-3. Checkout the code and install dependencies
+1. Install [.NET Core](https://www.microsoft.com/net/core#macos)
+2. Install Git
+3. Install a recent version of [NodeJS](https://nodejs.org/en/download/)
+4. Checkout the code and install dependencies
 ```
 git clone https://github.com/99xt/jira-journal
 cd jira-journal
 npm install
 ```
-4. Download ngrok and copy to app root
+5. Download [ngrok](https://ngrok.com/download) and copy to `bot` and `seranet`
 
 ### Packaging
 JIRA Journal can be packaged to Skype Bot and other [channels that is supported by Bot Framework](https://docs.botframework.com/en-us/csharp/builder/sdkreference/gettingstarted.html#channels).
