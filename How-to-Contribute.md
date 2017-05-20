@@ -11,13 +11,14 @@ To understand how JIRA Journal works or to debug an issue, get the source, build
 1. Install [.NET Core](https://www.microsoft.com/net/core#macos)
 2. Install Git
 3. Install a recent version of [NodeJS](https://nodejs.org/en/download/)
-4. Checkout the code and install dependencies
+4. Install [Bot Framework Emulator](https://github.com/Microsoft/BotFramework-Emulator/releases)
+5. Checkout the code and install dependencies
 ```
 git clone https://github.com/99xt/jira-journal
 cd jira-journal
 npm install
 ```
-5. Download [ngrok](https://ngrok.com/download) and copy to `bot` and `seranet`
+6. Download [ngrok](https://ngrok.com/download) and copy to `bot` folder
 
 ### Packaging
 JIRA Journal can be packaged to Skype Bot and other [channels that is supported by Bot Framework](https://docs.botframework.com/en-us/csharp/builder/sdkreference/gettingstarted.html#channels).
@@ -28,7 +29,21 @@ JIRA Journal can be packaged to Skype Bot and other [channels that is supported 
 TBD
 
 ### Debugging
-TBD
+JIRA Journal has multi-process architecture and your code is executed in different processes.
+
+The `bot` process runs the UI code in a node shell.
+```
+cd bot
+node .
+```
+
+The `seranet` backend API code runs in a .NET host process.
+```
+cd seranet
+dotnet run
+```
+
+Run the Bot Framework Emulator for [Testing and Debugging](https://docs.microsoft.com/en-us/bot-framework/debug-bots-emulator).
 
 ### Linting
 TBD
