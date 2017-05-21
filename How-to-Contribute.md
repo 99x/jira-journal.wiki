@@ -32,12 +32,20 @@ TBD
 JIRA Journal has multi-process architecture and your code is executed in different processes.
 
 The `bot` process runs the UI code in a node shell.
+
+1. Create a `.env` file inside `bot` folder with following [schema](https://github.com/99xt/jira-journal/blob/master/bot/.env.schema)
+2. Fill in the configurations accordingly
+3. Run the bot
 ```
 cd bot
 node .
 ```
 
 The `seranet` backend API code runs in a .NET host process.
+
+1. Create a `appsettings.json` file inside `seranet` folder with following [schema](https://github.com/99xt/jira-journal/tree/master/seranet/appsettings.Schema.json)
+2. Fill in the configurations accordingly
+3. Run the service
 ```
 cd seranet
 dotnet run
